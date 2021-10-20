@@ -182,3 +182,5 @@ class SvgPathFillImage(SvgPathImage):
     """
 
     background = "white"
+
+# updated 2021-10-20T23:21:58
