@@ -43,3 +43,5 @@ def update_manpage(data):
         with filename.open("w") as f:
             for line in lines:
                 f.write(line)
+
+# updated 2021-11-01T01:42:58
